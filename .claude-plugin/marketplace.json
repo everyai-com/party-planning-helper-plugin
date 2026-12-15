@@ -1,0 +1,14 @@
+{
+  "name": "party-planning-helper",
+  "description": "Party Planning Helper: Party budgets and timelines.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "party-planning-helper",
+      "source": "./",
+      "description": "Party budgets and timelines: party budget, headcount plan, party timeline, party checklist."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "party-planning-helper": {
+      "type": "http",
+      "url": "https://party-plan.magicteams.ai/mcp"
+    }
+  }
+}

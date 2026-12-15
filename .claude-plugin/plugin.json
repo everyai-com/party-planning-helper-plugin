@@ -1,0 +1,26 @@
+{
+  "name": "party-planning-helper",
+  "version": "1.0.0",
+  "description": "Party budgets and timelines: party budget, headcount plan, party timeline, party checklist.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://party-plan.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/party-planning-helper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "budget",
+    "checklist",
+    "headcount",
+    "party",
+    "plan",
+    "timeline",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "Party Planning Helper",
+  "documentationUrl": "https://party-plan.magicteams.ai/",
+  "supportUrl": "https://party-plan.magicteams.ai/support",
+  "privacyPolicyUrl": "https://party-plan.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://party-plan.magicteams.ai/terms"
+}
