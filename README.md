@@ -4,14 +4,8 @@ Party budgets and timelines. A Claude plugin by Magicteams AI that connects the 
 
 Tools: Party budget, Headcount plan, Party timeline, Party checklist.
 
-- Website: https://party-plan.magicteams.ai/
-- Privacy: https://party-plan.magicteams.ai/privacy
-- Terms: https://party-plan.magicteams.ai/terms
-- Support: https://party-plan.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/party-planning-helper-plugin
-/plugin install party-planning-helper@party-planning-helper
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
